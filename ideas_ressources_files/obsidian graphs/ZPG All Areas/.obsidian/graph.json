@@ -5,104 +5,13 @@
   "showAttachments": false,
   "hideUnresolved": false,
   "showOrphans": true,
-  "collapse-color-groups": true,
+  "collapse-color-groups": false,
   "colorGroups": [
     {
-      "query": "tag:#TBD",
+      "query": "tag:#Plant",
       "color": {
         "a": 1,
-        "rgb": 16711680
-      }
-    },
-    {
-      "query": "tag:#NeighboursHouse",
-      "color": {
-        "a": 1,
-        "rgb": 1408565
-      }
-    },
-    {
-      "query": "tag:#PiratesBeach",
-      "color": {
-        "a": 1,
-        "rgb": 42751
-      }
-    },
-    {
-      "query": "tag:#FarFuture",
-      "color": {
-        "a": 1,
-        "rgb": 16666045
-      }
-    },
-    {
-      "query": "tag:#LostCity",
-      "color": {
-        "a": 1,
-        "rgb": 16766208
-      }
-    },
-    {
-      "query": "tag:#DarkAges",
-      "color": {
-        "a": 1,
-        "rgb": 5832959
-      }
-    },
-    {
-      "query": "tag:#JurassicMarsh",
-      "color": {
-        "a": 1,
-        "rgb": 1787149
-      }
-    },
-    {
-      "query": "tag:#TheZombosseum",
-      "color": {
-        "a": 1,
-        "rgb": 5052715
-      }
-    },
-    {
-      "query": "tag:#ZCorpIntraSpaceTime",
-      "color": {
-        "a": 1,
-        "rgb": 65425
-      }
-    },
-    {
-      "query": "tag:#OldWildEgypt",
-      "color": {
-        "a": 1,
-        "rgb": 16741120
-      }
-    },
-    {
-      "query": "tag:#SteamCity",
-      "color": {
-        "a": 1,
-        "rgb": 8284007
-      }
-    },
-    {
-      "query": "tag:#NeonCarnival",
-      "color": {
-        "a": 1,
-        "rgb": 16748453
-      }
-    },
-    {
-      "query": "tag:#KongfuMausoleum",
-      "color": {
-        "a": 1,
-        "rgb": 9209940
-      }
-    },
-    {
-      "query": "tag:#TrainingGrounds",
-      "color": {
-        "a": 1,
-        "rgb": 5321498
+        "rgb": 2031360
       }
     }
   ],

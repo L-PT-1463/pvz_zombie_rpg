@@ -7,4 +7,5 @@ Electric plants from other areas can spawn.
 Bosses:
 - [[Fila-mint]]
 - [[The Pinearch]]
+- [[Astro Vera]]
 - [[Beta-Carrotina]]
