@@ -13,6 +13,13 @@
         "a": 1,
         "rgb": 2031360
       }
+    },
+    {
+      "query": "tag:#Spawnling",
+      "color": {
+        "a": 1,
+        "rgb": 16711680
+      }
     }
   ],
   "collapse-display": true,
@@ -25,6 +32,6 @@
   "repelStrength": 10,
   "linkStrength": 0.849272349272349,
   "linkDistance": 259,
-  "scale": 0.1339356750452564,
+  "scale": 0.0886890815685648,
   "close": true
 }
